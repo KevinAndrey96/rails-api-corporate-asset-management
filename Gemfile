@@ -24,7 +24,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Spanish translations for Rails validations, dates and helpers [https://github.com/svenfuchs/rails-i18n]
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin Ajax possible
 # gem "rack-cors"
